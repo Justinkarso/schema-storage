@@ -1,0 +1,37 @@
+{
+  "name": "schema-storage",
+  "version": "0.1.0",
+  "description": "TypeScript-first localStorage wrapper with typed keys, schema validation, and automatic migrations",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "localStorage",
+    "storage",
+    "typescript",
+    "validation",
+    "migration",
+    "schema",
+    "zod"
+  ],
+  "author": "Justinkarso",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Justinkarso/schema-storage"
+  },
+  "peerDependencies": {
+    "zod": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "typescript": "^5.9.3",
+    "zod": "^4.2.1"
+  }
+}
